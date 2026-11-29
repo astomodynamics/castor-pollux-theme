@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "pollux-afterglow",
+  "name": "Pollux Afterglow",
+  "version": "0.1.0",
+  "description": "A plum-black Orca theme with soft lavender, apricot, and mint.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "pollux-afterglow-dark",
+        "title": "Pollux Afterglow",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "pollux-afterglow-dark",
+        "title": "Pollux Afterglow",
+        "path": "themes/terminal.json"
+      }
+    ]
+  }
+}
