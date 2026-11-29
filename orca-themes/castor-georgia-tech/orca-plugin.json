@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "id": "castor-georgia-tech",
+  "name": "Castor Georgia Tech",
+  "version": "0.2.0",
+  "description": "A Georgia Tech navy and gold theme for Orca, its editor, and its terminal.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "castor-georgia-tech-dark",
+        "title": "Castor Georgia Tech",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "castor-georgia-tech-dark",
+        "title": "Castor Georgia Tech",
+        "path": "themes/terminal.json"
+      }
+    ]
+  }
+}

@@ -9,7 +9,7 @@ text = "#160d10"
 cursor = "#d06878"
 
 [colors.selection]
-text = CellForeground
+text = "CellForeground"
 background = "#d0687840"
 
 [colors.normal]

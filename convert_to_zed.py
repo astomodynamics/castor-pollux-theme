@@ -396,14 +396,15 @@ def convert_theme(vscode_theme: dict, theme_name: str) -> dict:
 
 def main():
     """Main conversion function."""
-    themes_dir = Path('/home/astomodynamics/github/castor-pollux-theme/themes')
-    output_dir = Path('/home/astomodynamics/.config/zed/themes')
+    root = Path(__file__).resolve().parent
+    themes_dir = root / 'themes'
+    output_dir = Path.home() / '.config' / 'zed' / 'themes'
 
     # Ensure output directory exists
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # Read package.json for theme metadata
-    package_path = Path('/home/astomodynamics/github/castor-pollux-theme/package.json')
+    package_path = root / 'package.json'
     with open(package_path) as f:
         package = json.load(f)
 
