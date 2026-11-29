@@ -147,13 +147,24 @@ strings that can be pasted into the app's Appearance settings. Codex share
 strings customize the app palette but use a built-in Codex code theme for
 syntax highlighting.
 
-For Orca 1.4.246 or later, [Castor Georgia Tech](orca-themes/castor-georgia-tech/) includes the app, editor, and terminal palette. Install it from the repository root:
+For Orca 1.4.246 or later, these dark themes include matching app, editor, and terminal colors.
+
+| Theme | Palette | Plugin folder |
+|-------|---------|---------------|
+| Castor Georgia Tech | Georgia Tech navy and gold | [castor-georgia-tech](orca-themes/castor-georgia-tech/) |
+| Pollux Afterglow | Plum-black, lavender, and apricot | [pollux-afterglow](orca-themes/pollux-afterglow/) |
+| Castor Graphite | Warm charcoal and soft blue-gray | [castor-pollux-studio](orca-themes/castor-pollux-studio/) |
+| Castor Ion | Deep olive and lime | [castor-pollux-studio](orca-themes/castor-pollux-studio/) |
+
+Run the command for the plugin you want from the repository root. Castor Graphite and Castor Ion install together.
 
 ```bash
 orca plugin install ./orca-themes/castor-georgia-tech
+orca plugin install ./orca-themes/pollux-afterglow
+orca plugin install ./orca-themes/castor-pollux-studio
 ```
 
-Select **Castor Georgia Tech** under **Settings → Appearance → Dark theme**. Set **Dark editor theme** to **Same as app theme** to share the palette with the editor, and select **Castor Georgia Tech** under **Settings → Terminal → Dark theme** for the terminal.
+Choose a theme under **Settings → Appearance → Dark theme**. Set **Dark editor theme** to **Same as app theme** to share the palette with the editor. For the terminal, select the same name under **Settings → Terminal → Dark theme**.
 
 ## Regenerating Exports
 

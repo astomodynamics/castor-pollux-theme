@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 2,
+  "id": "castor-pollux-studio",
+  "name": "Castor & Pollux Studio",
+  "version": "0.1.1",
+  "description": "Graphite and olive-lime dark themes for the Orca app, editor, and terminal.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "castor-graphite-dark",
+        "title": "Castor Graphite",
+        "path": "themes/castor-graphite.json"
+      },
+      {
+        "id": "castor-ion-dark",
+        "title": "Castor Ion",
+        "path": "themes/castor-ion.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "castor-graphite-dark",
+        "title": "Castor Graphite",
+        "path": "themes/castor-graphite-terminal.json"
+      },
+      {
+        "id": "castor-ion-dark",
+        "title": "Castor Ion",
+        "path": "themes/castor-ion-terminal.json"
+      }
+    ]
+  }
+}
