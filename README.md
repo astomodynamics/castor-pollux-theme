@@ -18,7 +18,9 @@ Hand-crafted navy/blue themes with golden yellow highlights, semantic highlighti
 
 | Theme | Background | Accent | Vibe |
 |-------|-----------|--------|------|
-| **Castor Georgia Tech** | `#001528` GT Navy | `#B3A369` Tech Gold | Official GT colors, teal functions |
+| **Castor Georgia Tech** | `#051E39` GT Navy | `#B39051` Tech Gold | 2026–27 GT colors, teal functions |
+
+Castor Georgia Tech uses the 2026–27 brand palette with darker navy panels and lighter selection fills. [Georgia Tech Brand Guide](https://brand.gatech.edu/our-look/colors)
 
 ### Earth & Patina (NEW)
 
@@ -145,6 +147,14 @@ strings that can be pasted into the app's Appearance settings. Codex share
 strings customize the app palette but use a built-in Codex code theme for
 syntax highlighting.
 
+For Orca 1.4.246 or later, [Castor Georgia Tech](orca-themes/castor-georgia-tech/) includes the app, editor, and terminal palette. Install it from the repository root:
+
+```bash
+orca plugin install ./orca-themes/castor-georgia-tech
+```
+
+Select **Castor Georgia Tech** under **Settings → Appearance → Dark theme**. Set **Dark editor theme** to **Same as app theme** to share the palette with the editor, and select **Castor Georgia Tech** under **Settings → Terminal → Dark theme** for the terminal.
+
 ## Regenerating Exports
 
 Run the conversion helpers from the repository root with Python 3:
@@ -152,12 +162,14 @@ Run the conversion helpers from the repository root with Python 3:
 ```bash
 python3 convert_to_terminal.py
 python3 convert_to_zed.py
-python3 convert_to_codex.py --theme "Castor Georgia Tech" --code-theme github
+python3 convert_to_codex.py --code-theme github
+python3 convert_to_orca.py
 ```
 
 `convert_to_terminal.py` regenerates the committed files in [`terminal/`](terminal/). `convert_to_zed.py` writes the Zed theme family into your local Zed themes directory.
 `convert_to_codex.py` writes Codex theme share strings into
-[`codex-themes/`](codex-themes/). Omit `--theme` to export the full collection.
+[`codex-themes/`](codex-themes/). To export a single theme separately, set `--theme` and `--output-dir`.
+`convert_to_orca.py` regenerates the Castor Georgia Tech plugin palettes in [`orca-themes/`](orca-themes/).
 
 To import Castor Georgia Tech:
 

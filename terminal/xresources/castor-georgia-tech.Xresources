@@ -1,21 +1,21 @@
 ! Castor Georgia Tech - Castor & Pollux Theme Collection
 
-*.background: #001528
+*.background: #051E39
 *.foreground: #c0c8d8
-*.cursorColor: #B3A369
+*.cursorColor: #B39051
 
-*.color0: #0d2640
+*.color0: #16314F
 *.color1: #e06070
 *.color2: #6cc490
-*.color3: #B3A369
-*.color4: #4a88c0
+*.color3: #B39051
+*.color4: #568FC4
 *.color5: #a080c8
 *.color6: #50b0c0
 *.color7: #c0c8d8
-*.color8: #3a5878
+*.color8: #7992AD
 *.color9: #f08090
 *.color10: #90d8aa
-*.color11: #c8bd86
+*.color11: #D0B17C
 *.color12: #70a8d8
 *.color13: #baa0dd
 *.color14: #70c8d5

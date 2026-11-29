@@ -3,12 +3,12 @@
 
 [/]
 visible-name='Castor Georgia Tech'
-background-color='#001528'
+background-color='#051E39'
 foreground-color='#c0c8d8'
-cursor-background-color='#B3A369'
-cursor-foreground-color='#001528'
-highlight-background-color='#00305770'
+cursor-background-color='#B39051'
+cursor-foreground-color='#051E39'
+highlight-background-color='#163B5D'
 highlight-foreground-color='#c0c8d8'
 use-theme-colors=false
 bold-is-bright=true
-palette=['#0d2640', '#e06070', '#6cc490', '#B3A369', '#4a88c0', '#a080c8', '#50b0c0', '#c0c8d8', '#3a5878', '#f08090', '#90d8aa', '#c8bd86', '#70a8d8', '#baa0dd', '#70c8d5', '#ffffff']
+palette=['#16314F', '#e06070', '#6cc490', '#B39051', '#568FC4', '#a080c8', '#50b0c0', '#c0c8d8', '#7992AD', '#f08090', '#90d8aa', '#D0B17C', '#70a8d8', '#baa0dd', '#70c8d5', '#ffffff']

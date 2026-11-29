@@ -27,7 +27,7 @@ class ConvertToCodexTests(unittest.TestCase):
         self.assertEqual(
             payload["theme"],
             {
-                "accent": "#b3a369",
+                "accent": "#b39051",
                 "contrast": 60,
                 "fonts": {"code": None, "ui": None},
                 "ink": "#e0e4ea",
@@ -37,7 +37,7 @@ class ConvertToCodexTests(unittest.TestCase):
                     "diffRemoved": "#e06070",
                     "skill": "#a080c8",
                 },
-                "surface": "#001528",
+                "surface": "#051e39",
             },
         )
 

@@ -91,7 +91,7 @@ def gen_alacritty(name: str, tc: dict) -> str:
     lines.append(f'cursor = "{tc["cursor"]}"')
     lines.append('')
     lines.append('[colors.selection]')
-    lines.append(f'text = CellForeground')
+    lines.append('text = "CellForeground"')
     lines.append(f'background = "{tc["selection"]}"')
     lines.append('')
     lines.append('[colors.normal]')
@@ -339,11 +339,12 @@ def slugify(name: str) -> str:
 
 
 def main():
-    themes_dir = Path('/home/astomodynamics/github/castor-pollux-theme/themes')
-    output_base = Path('/home/astomodynamics/github/castor-pollux-theme/terminal')
+    root = Path(__file__).resolve().parent
+    themes_dir = root / 'themes'
+    output_base = root / 'terminal'
 
     # Read package.json for labels
-    package_path = Path('/home/astomodynamics/github/castor-pollux-theme/package.json')
+    package_path = root / 'package.json'
     with open(package_path) as f:
         package = json.load(f)
 
